@@ -1,1 +1,1 @@
-Welcome to the Open-Market wiki!
+Open Market 프로젝트에서 팀원과 정한 Code Convention, Ground Rule, Scrum을 기재한 공간입니다.
